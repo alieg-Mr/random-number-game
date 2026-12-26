@@ -1,0 +1,16 @@
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.exe
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.deps.json
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.runtimeconfig.json
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.runtimeconfig.dev.json
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.dll
+C:\Users\alica\OneDrive\Desktop\random game\bin\Debug\net10.0\random game.pdb
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.AssemblyInfoInputs.cache
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.AssemblyInfo.cs
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.csproj.CoreCompileInputs.cache
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.dll
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\refint\random game.dll
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.pdb
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random game.genruntimeconfig.cache
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\ref\random game.dll
+C:\Users\alica\OneDrive\Desktop\random game\obj\Debug\net10.0\random g.2889287A.Up2Date
